@@ -1,0 +1,35 @@
+JWT_SECRET_KEY = e0067c30d6b02d898ac6fe108243e578479605d64992163006aa31fe2f2f57a9
+# Virtual environments
+.venv/
+.venv*/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Large dataset CSVs (keep sample_orders.csv)
+*.csv
+!frontend/public/sample_orders.csv
+
+# OS / Editor
+.DS_Store
+Thumbs.db

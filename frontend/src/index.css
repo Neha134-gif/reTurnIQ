@@ -1,0 +1,138 @@
+:root {
+  /* ---------- Brand ---------- */
+  --color-primary: #176b4d;
+  --color-primary-hover: #12563e;
+  --color-primary-soft: #edf7f2;
+
+  /* ---------- Backgrounds ---------- */
+  --color-bg: #fdfcf9;
+  --color-surface: #ffffff;
+  --color-surface-soft: #f3f5f2;
+
+  /* ---------- Text ---------- */
+  --color-text: #171b19;
+  --color-text-secondary: #5f6863;
+  --color-text-muted: #89918c;
+
+  /* ---------- Borders ---------- */
+  --color-border: #e2e6e3;
+  --color-border-strong: #d3d9d5;
+
+  /* ---------- Risk ---------- */
+  --color-risk-low: #247a54;
+  --color-risk-low-bg: #edf7f2;
+
+  --color-risk-medium: #a46b12;
+  --color-risk-medium-bg: #fff7e8;
+
+  --color-risk-high: #b4473f;
+  --color-risk-high-bg: #fdf0ef;
+
+  /* ---------- Typography ---------- */
+  --font-sans:
+    Inter,
+    ui-sans-serif,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Helvetica,
+    Arial,
+    sans-serif;
+
+  /* ---------- Radius ---------- */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+
+  /* ---------- Shadows ---------- */
+  --shadow-sm:
+    0 1px 2px rgba(16, 24, 20, 0.04);
+
+  --shadow-md:
+    0 8px 24px rgba(16, 24, 20, 0.06);
+
+  /* ---------- Layout ---------- */
+  --container-width: 1180px;
+  --page-padding: 24px;
+
+  font-family: var(--font-sans);
+  line-height: 1.5;
+  font-weight: 400;
+
+  color: var(--color-text);
+  background: var(--color-bg);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  border: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+  margin: 0;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+::selection {
+  background: #dceee6;
+  color: var(--color-text);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+@media (max-width: 768px) {
+  :root {
+    --page-padding: 18px;
+  }
+}
